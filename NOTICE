@@ -1,0 +1,90 @@
+Stock Pulse
+Copyright (c) 2026 nikhil.r
+
+This product is licensed under the MIT License — see LICENSE for the full text.
+
+---------------------------------------------------------------------------
+THIRD-PARTY DEPENDENCIES
+---------------------------------------------------------------------------
+
+Stock Pulse does not include or redistribute the source code of any
+third-party package. The packages listed below are installed separately by
+pip at install time and remain subject to their own licenses. When you
+redistribute Stock Pulse together with a virtual environment or a packaged
+build, you are also redistributing these dependencies and you must comply
+with their license terms.
+
+Direct runtime dependencies
+---------------------------
+These are the packages declared in `pyproject.toml`:
+
+* PySide6                  — LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+                             https://www.qt.io/licensing/
+                             Stock Pulse links dynamically to PySide6 via the
+                             standard Python import system; no PySide6 source
+                             is statically linked or modified, and Stock Pulse
+                             does not bundle a PySide6 binary in any
+                             distribution it produces.
+* pyqtgraph                — MIT — https://github.com/pyqtgraph/pyqtgraph
+* numpy                    — BSD-3-Clause (with portions under 0BSD, MIT,
+                             Zlib, CC0-1.0) — https://numpy.org/
+* yfinance                 — Apache-2.0 — https://github.com/ranaroussi/yfinance
+* tomli-w                  — MIT — https://github.com/hukkin/tomli-w
+* platformdirs             — MIT — https://github.com/platformdirs/platformdirs
+
+Transitive runtime dependencies
+-------------------------------
+The packages above pull in further dependencies via pip. The exact list
+varies with the resolver and your platform, but commonly includes:
+
+  pandas (BSD-3-Clause), python-dateutil (Apache-2.0 OR BSD-3-Clause),
+  pytz (MIT), six (MIT), requests (Apache-2.0), urllib3 (MIT),
+  charset-normalizer (MIT), idna (BSD-3-Clause), certifi (MPL-2.0),
+  curl_cffi (MIT), cffi (MIT), pycparser (BSD-3-Clause),
+  beautifulsoup4 (MIT), soupsieve (MIT), websockets (BSD-3-Clause),
+  multitasking (Apache-2.0), protobuf (BSD-3-Clause), peewee (MIT),
+  frozendict (LGPL-3.0-only), shiboken6 (LGPL-3.0 OR GPL-2.0 OR GPL-3.0),
+  PySide6_Addons / PySide6_Essentials (LGPL-3.0 OR GPL-2.0 OR GPL-3.0),
+  packaging (Apache-2.0 OR BSD-2-Clause), pygments (BSD-2-Clause),
+  rich (MIT), markdown-it-py (MIT), mdurl (MIT), typing_extensions (PSF-2.0),
+  colorama (BSD-3-Clause).
+
+For an authoritative, up-to-date list of what is actually installed in any
+given environment, run:
+
+    pip install pip-licenses && pip-licenses --format=plain --with-urls
+
+Stock Pulse does not redistribute the source or binaries of any of these
+packages. They are fetched independently by pip from the Python Package
+Index (PyPI) at install time and remain subject to their own license
+terms. Anyone who creates a packaged or bundled distribution of Stock
+Pulse (for example via PyInstaller, Nuitka, AppImage, Flatpak, Snap,
+Docker, or by shipping a pre-populated virtual environment) is
+responsible for complying with the license terms of every dependency
+they include.
+
+Development dependencies (not redistributed)
+--------------------------------------------
+* pytest, pytest-qt, pytest-mock — MIT
+* ruff                     — MIT
+* mypy                     — MIT
+
+---------------------------------------------------------------------------
+DATA SOURCE NOTICE
+---------------------------------------------------------------------------
+
+Stock Pulse retrieves market quotes and historical candles via the `yfinance`
+package, which queries Yahoo Finance public endpoints. "Yahoo!" and "Yahoo
+Finance" are trademarks of their respective owner. Stock Pulse is neither
+affiliated with, sponsored by, nor endorsed by Yahoo or any of its corporate
+affiliates. Use of Yahoo Finance data is subject to the Yahoo Terms of
+Service and is intended for personal, non-commercial use only. Users are
+solely responsible for complying with those terms in their jurisdiction.
+
+---------------------------------------------------------------------------
+TRADEMARKS
+---------------------------------------------------------------------------
+
+"Stock Pulse" is used here as a descriptive project name. Any other names,
+logos, or marks referenced (Yahoo!, Microsoft, Qt, PySide6, etc.) are the
+property of their respective owners.

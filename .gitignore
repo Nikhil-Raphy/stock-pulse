@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+*.whl
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Editor / OS / agent harness state
+.idea/
+.vscode/
+.claude/
+.aider*
+.cursor/
+*.swp
+*.swo
+.DS_Store
+
+# App runtime (shouldn't appear in repo, but just in case)
+*.log
+
+# Local-only secrets, even though we don't expect any in this project
+*.pem
+*.key
+secrets.toml
+.envrc

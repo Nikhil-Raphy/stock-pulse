@@ -1,0 +1,13 @@
+blank_issues_enabled: false
+contact_links:
+  - name: This project does not accept issues or contributions
+    url: ./blob/main/CONTRIBUTING.md
+    about: >
+      Stock Pulse is a personal repository. Bug reports, feature requests,
+      and pull requests are not accepted. You are welcome to fork the
+      project under the MIT License and develop your own version.
+  - name: Report a security vulnerability (private)
+    url: ./security/advisories/new
+    about: >
+      Use GitHub's private vulnerability reporting for any security issues.
+      See SECURITY.md.
